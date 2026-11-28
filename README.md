@@ -5,5 +5,5 @@ github practice
 # git status (check status)
 # M= File Modified
 # U= Untracked File
-# git add (add new or changed files in working directory to the git staging area)
-# git commit (it is reord of changeg)
+# git add file name (add new or changed files in working directory to the git staging area)
+# git commit -m "comment" (it is reord of changeg)
