@@ -14,5 +14,7 @@ github practice
 # git checkout -b <- branch name-> (to create new branch)
 # git branch -d  <-branch name> (to delete branch) first navigate from one branch to other branch then delete branch
 # git pull origin main (used to fetch and download content from a remote repo and immediately update the local repo to match the content)
+# git diff branch name (to compare commits, branches, files and more)
+# An event that takes place when git is unable to automatically reolve differnce in code between two commits
 
 
