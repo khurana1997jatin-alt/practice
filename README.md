@@ -16,9 +16,9 @@ github practice
 # git pull origin main (used to fetch and download content from a remote repo and immediately update the local repo to match the content)
 # git diff branch name (to compare commits, branches, files and more)
 # An event that takes place when git is unable to automatically reolve differnce in code between two commits
-# undoing changes
 
-# Case1: Staged Changes
+# Undoing changes
+# Case1: Staged Changes (changes that add not commit)
  # git rest <-file name->
  # git  reset
 
@@ -26,8 +26,9 @@ github practice
  # git reset HEAD-1
 
 # Case 3: comited changes (for many commits)
+# git log used for find hash value
  # git reset<-commit hash->
- # git reset --hard<-commit hash->
+ # git reset --hard<-commit hash-> (code also come in the file)
 
 
 
